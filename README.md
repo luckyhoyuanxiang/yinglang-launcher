@@ -9,7 +9,12 @@ https://github.com/luckyhoyuanxiang/yinglang-launcher/releases
 
 如你在付费渠道购买到本软件，请立即退款举报。
 
+特别致谢：本桌面原包来源于「蜡笔小新」，在此基础上美化与功能增强，感谢原作者的分享。
+
 ## 功能简介
+
+![桌面主界面](screenshot-map.png)
+![未填Key提示](screenshot-nokey.png)
 
 CarPlay 风格车机桌面：
 
